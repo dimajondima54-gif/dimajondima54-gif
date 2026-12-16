@@ -12,5 +12,5 @@
 </p>
 
 <p align="center">
-  Создано с ❤️ Muhammad Yusuf
+  Muhammadyusuf
 </p>
