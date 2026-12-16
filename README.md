@@ -1,4 +1,4 @@
-# 👋 Привет! Я Muhammad Yusuf!
+# 👋 Привет! Я Muhammadyusuf!
 
 Я из Узбекистана 🇺🇿
 
