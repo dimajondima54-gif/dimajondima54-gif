@@ -1,115 +1,111 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:101b3d,100:dc143c&height=250&section=header&text=MUHAMMAD%20YUSUF&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20LEARNER&descSize=16&descAlignY=57" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:101b3d,100:dc143c&height=240&section=header&text=MUHAMMAD%20YUSUF&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20LEARNER&descSize=15&descAlignY=58" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=FF334F&center=true&vCenter=true&width=700&lines=Python+Developer+in+Progress;Web+Development+Enthusiast;Building+My+Own+Projects;Turning+Ideas+Into+Reality;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=FF334F&center=true&vCenter=true&width=650&lines=Python+Developer+in+Progress;Web+Development+Enthusiast;Building+My+Own+Projects;Always+Learning+Something+New" />
+
+<br/>
+
+<a href="https://github.com/dimajondima54-gif">
+<img src="https://img.shields.io/badge/GitHub-dimajondima54--gif-101b3d?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://pythonacademyuz.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Python%20Academy-dc143c?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 <br/><br/>
 
-<a href="https://github.com/dimajondima54-gif"> <img src="https://img.shields.io/badge/GitHub-dimajondima54--gif-101b3d?style=for-the-badge&logo=github&logoColor=white"/> </a> <a href="https://python-academy-blue.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-Python%20Academy-dc143c?style=for-the-badge&logo=vercel&logoColor=white"/> </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=dimajondima54-gif&label=PROFILE+VISITORS&color=dc143c&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=dimajondima54-gif&label=PROFILE+VISITORS&color=dc143c&style=flat-square"/>
 
 </div>
+
+---
 
 <div align="center">
 
-🔴 ABOUT ME
+# 🔴 ОБО МНЕ
 
-Привет! Я Muhammad Yusuf 👋
+### Привет! Я Muhammad Yusuf 👋
 
 </div>
 
-🇺🇿 Начинающий разработчик из Узбекистана.
+Я начинающий разработчик из Узбекистана 🇺🇿
 
-Мне нравится программирование, создание сайтов и разработка собственных проектов. Сейчас я изучаю Python и Web Development, постепенно расширяю свои знания и превращаю идеи в реальные продукты.
+Мне нравится создавать собственные проекты, изучать программирование и превращать идеи в реальные продукты.
 
-<table> <tr> <td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%">
 
-💻 WHAT I DO
+**💻 Направление**
 
-🐍 Изучаю Python
-
-🌐 Создаю сайты
-
-⚡ Изучаю JavaScript
-
-🚀 Работаю над своими проектами
+- Python Development
+- Web Development
+- Frontend Development
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-🎯 MY GOALS
+**🚀 Мой подход**
 
-Создавать полезные проекты
-
-Улучшать навыки программирования
-
-Изучать новые технологии
-
-Развиваться как разработчик
+- Изучать новое
+- Создавать проекты
+- Решать задачи
+- Постоянно развиваться
 
 </td>
 </tr>
 </table>
 
-⚡ TECH STACK
+---
+
+# ⚡ МОИ НАВЫКИ
 
 <div align="center">
 
-💻 Programming Languages
+### Языки программирования
 
 <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark"/>
 
-🛠️ Tools & Platforms
+### Инструменты разработчика
 
 <img src="https://skillicons.dev/icons?i=vscode,git,github,vercel&theme=dark"/>
 
 </div>
 
-🚀 FEATURED PROJECTS
+---
 
-<div align="center">
+## 🚀 МОИ ПРОЕКТЫ
 
-🐍 PYTHON ACADEMY
+### 🐍 Python Academy
+**Образовательная платформа для изучения Python**
 
-<img src="https://img.shields.io/badge/PROJECT-01-DC143C?style=for-the-badge"/> <img src="https://img.shields.io/badge/STATUS-LIVE-101B3D?style=for-the-badge"/>
+Интерактивный сайт на узбекском языке, где можно изучать основы Python, смотреть уроки, проходить тесты и отслеживать свой прогресс.
 
-Learn Python. Practice. Improve.
+**Технологии:** HTML · CSS · JavaScript
 
-Образовательная платформа для изучения Python на узбекском языке.
+[🌐 Открыть сайт](https://python-academy-blue.vercel.app/) · [💻 Исходный код](https://github.com/dimajondima54-gif/Python-Academy)
 
-</div>
+---
 
-✨ FEATURES
+*Больше проектов скоро появится здесь...*
 
-📚 Уроки по программированию
 
-🎥 Обучающие видео
-
-💡 Понятные объяснения и примеры кода
-
-🧠 Интерактивные тесты
-
-📊 Просмотр результатов
-
-💾 Сохранение прогресса в браузере
-
-🧰 BUILT WITH
+**Технологии проекта:**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,vscode,vercel&theme=dark"/>
 
 <div align="center">
 
-<a href="https://python-academy-blue.vercel.app/"> <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-DC143C?style=for-the-badge"/> </a>
-
-<a href="https://github.com/dimajondima54-gif/Python-Academy"> <img src="https://img.shields.io/badge/💻_VIEW_SOURCE_CODE-101B3D?style=for-the-badge"/> </a>
+<a href="https://pythonacademyuz.vercel.app">
+<img src="https://img.shields.io/badge/ОТКРЫТЬ_PYTHON_ACADEMY-DC143C?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 </div>
 
-📊 GITHUB ANALYTICS
+---
+
+# 📊 GITHUB ANALYTICS
 
 <div align="center">
 
@@ -121,7 +117,9 @@ Learn Python. Practice. Improve.
 
 </div>
 
-🔥 CONTRIBUTION ACTIVITY
+---
+
+# 🔥 МОЯ АКТИВНОСТЬ
 
 <div align="center">
 
@@ -133,56 +131,34 @@ Learn Python. Practice. Improve.
 
 </div>
 
-🎯 MY ROADMAP
+---
 
-Technology
+# 🎯 МОЙ ROADMAP
 
-My Goal
+| Направление | Цель |
+|:---|:---|
+| 🐍 Python | Продолжать изучение |
+| 🌐 HTML / CSS | Создавать современные сайты |
+| ⚡ JavaScript | Углубить знания |
+| 🔥 GitHub | Публиковать новые проекты |
+| 🚀 Development | Создавать собственные продукты |
 
-🐍 Python
-
-Improve programming skills
-
-🌐 HTML & CSS
-
-Build modern websites
-
-⚡ JavaScript
-
-Learn advanced concepts
-
-🔥 Git & GitHub
-
-Manage and publish projects
-
-🚀 Development
-
-Create bigger projects
-
-🌌 CURRENT FOCUS
+---
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LEARNING-PYTHON-101B3D?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/BUILDING-WEB_PROJECTS-DC143C?style=for-the-badge&logo=vercel&logoColor=white"/>
+# 💎 МОЙ ПРИНЦИП
 
-Learning by doing. Building by creating.
-
-</div>
-
-<div align="center">
-
-💎 MY PHILOSOPHY
-
-DON'T JUST LEARN — CREATE.
+### НЕ ПРОСТО ИЗУЧАТЬ — СОЗДАВАТЬ.
 
 CODE • LEARN • BUILD • REPEAT
 
+<br/>
+
+<img src="https://img.shields.io/badge/MADE_BY-MUHAMMAD_YUSUF-DC143C?style=for-the-badge"/>
+
 <br/><br/>
 
-<img src="https://img.shields.io/badge/CRAFTED_BY-MUHAMMAD_YUSUF-DC143C?style=for-the-badge"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc143c,50:101b3d,100:050816&height=140&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc143c,50:101b3d,100:050816&height=130&section=footer" width="100%"/>
 
 </div>
