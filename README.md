@@ -119,6 +119,14 @@
 
 ---
 
+# 🐍 GITHUB SNAKE
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/dimajondima54-gif/dimajondima54-gif/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Snake Animation"/>
+</div>
+
+---
+
 # 🔥 МОЯ АКТИВНОСТЬ
 
 <div align="center">
